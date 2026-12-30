@@ -1,0 +1,16 @@
+/node_modules
+/.next
+/.next-alt
+/out
+.env
+.env.*
+!.env.example
+*.tsbuildinfo
+next-env.d.ts
+.vercel
+
+# notes and database setup are kept out of the repository
+*.md
+!/README.md
+supabase/
+.claude/

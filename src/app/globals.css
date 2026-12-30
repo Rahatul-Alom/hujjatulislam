@@ -1,0 +1,169 @@
+@import "tailwindcss";
+
+/* One typeface for the whole site: SolaimanLipi (Bengali + Latin). Arabic-script text falls back to Amiri,
+   which SolaimanLipi does not cover. Type sizes are one step larger than Tailwind's defaults (all screens). */
+@theme {
+  --font-sans: 'SolaimanLipi', 'Amiri', 'Noto Naskh Arabic', system-ui, sans-serif;
+  --font-serif: 'SolaimanLipi', 'Amiri', serif;
+  --text-xs: 0.8125rem;   /* 13px (was 12) */
+  --text-sm: 0.9375rem;   /* 15px (was 14) */
+  --text-base: 1.0625rem; /* 17px (was 16) */
+  --text-lg: 1.1875rem;   /* 19px (was 18) */
+  --text-xl: 1.3125rem;   /* 21px (was 20) */
+  --text-2xl: 1.625rem;   /* 26px (was 24) */
+  --text-3xl: 2rem;       /* 32px (was 30) */
+  --text-4xl: 2.5rem;     /* 40px (was 36) */
+  --text-5xl: 3.25rem;    /* 52px (was 48) */
+  --text-6xl: 4rem;       /* 64px (was 60) */
+}
+
+@layer base {
+  :root {
+    --font-solaimanlipi: 'SolaimanLipi', 'Amiri', 'Noto Naskh Arabic', system-ui, sans-serif;
+    --font-sans: var(--font-solaimanlipi);
+    --font-serif: var(--font-solaimanlipi);
+    --font-arabic: 'Amiri', 'Noto Naskh Arabic', serif;
+    --font-bengali: var(--font-solaimanlipi);
+  }
+
+  body {
+    font-family: var(--font-sans);
+    background-color: #ffffff;
+    color: #1C1917;
+    text-rendering: optimizeLegibility;
+    -webkit-font-smoothing: antialiased;
+  }
+
+  /* Smooth scroll */
+  html {
+    scroll-behavior: smooth;
+  }
+}
+
+.font-arabic {
+  font-family: var(--font-arabic);
+}
+
+.font-solaimanlipi {
+  font-family: var(--font-solaimanlipi);
+}
+
+.font-bengali {
+  font-family: var(--font-bengali);
+}
+
+.font-editorial {
+  font-family: var(--font-bengali);
+} 
+
+/* Subtle Islamic geometric hairline ornament */
+.islamic-pattern-subtle {
+  background-color: #ffffff;
+  background-image: radial-gradient(rgba(180, 140, 70, 0.08) 1px, transparent 1px);
+  background-size: 24px 24px;
+}
+
+.islamic-border-ornament {
+  border-image: linear-gradient(to right, transparent, rgba(163, 112, 44, 0.35), transparent) 1;
+}
+
+/* Reading column maximum line length (65-75 chars) */
+.prose-reading {
+  max-width: 68ch;
+  line-height: 1.85;
+}
+
+/* RTL Specific typography support */
+[dir="rtl"] .font-arabic {
+  line-height: 2.1;
+}
+
+[dir="rtl"] {
+  text-align: right;
+}
+
+/* ===================================================================================
+   Motion — small, calm animations. Everyone who asks their OS for less motion gets none.
+   =================================================================================== */
+@keyframes fade-up {
+  from { opacity: 0; transform: translateY(12px); }
+  to   { opacity: 1; transform: translateY(0); }
+}
+@keyframes fade-in {
+  from { opacity: 0; }
+  to   { opacity: 1; }
+}
+@keyframes zoom-in {
+  from { opacity: 0; transform: scale(1.04); }
+  to   { opacity: 1; transform: scale(1); }
+}
+@keyframes slide-down {
+  from { opacity: 0; transform: translateY(-6px) scale(0.98); }
+  to   { opacity: 1; transform: translateY(0) scale(1); }
+}
+@keyframes bead-pop {
+  0%   { transform: scale(1); }
+  40%  { transform: scale(0.92); }
+  100% { transform: scale(1); }
+}
+@keyframes soft-pulse {
+  0%, 100% { opacity: 1; }
+  50%      { opacity: 0.55; }
+}
+
+.anim-fade-up   { animation: fade-up 480ms cubic-bezier(0.22, 1, 0.36, 1) backwards; }
+.anim-fade-in   { animation: fade-in 420ms ease-out backwards; }
+.anim-zoom-in   { animation: zoom-in 900ms cubic-bezier(0.22, 1, 0.36, 1) backwards; }
+.anim-slide-down { animation: slide-down 160ms ease-out backwards; transform-origin: top; }
+.anim-pop       { animation: bead-pop 220ms ease-out; }
+.anim-soft-pulse { animation: soft-pulse 2.4s ease-in-out infinite; }
+
+/* every page fades in when it is opened (the <main> element is re-keyed per route) */
+.page-enter { animation: fade-up 380ms cubic-bezier(0.22, 1, 0.36, 1) backwards; }
+
+/* staggered children: <div class="stagger"> <child/> <child/> ... */
+.stagger > * { animation: fade-up 520ms cubic-bezier(0.22, 1, 0.36, 1) backwards; }
+.stagger > *:nth-child(1) { animation-delay: 40ms; }
+.stagger > *:nth-child(2) { animation-delay: 90ms; }
+.stagger > *:nth-child(3) { animation-delay: 140ms; }
+.stagger > *:nth-child(4) { animation-delay: 190ms; }
+.stagger > *:nth-child(5) { animation-delay: 240ms; }
+.stagger > *:nth-child(6) { animation-delay: 290ms; }
+.stagger > *:nth-child(n + 7) { animation-delay: 340ms; }
+
+/* scroll reveal: elements with [data-reveal] start hidden only once JS has marked the page (no-JS = visible) */
+.js-reveal [data-reveal] {
+  opacity: 0;
+  transform: translateY(18px);
+  transition: opacity 650ms cubic-bezier(0.22, 1, 0.36, 1), transform 650ms cubic-bezier(0.22, 1, 0.36, 1);
+}
+.js-reveal [data-reveal].is-visible { opacity: 1; transform: none; }
+
+/* cards lift a little on hover */
+.card-lift { transition: transform 260ms cubic-bezier(0.22, 1, 0.36, 1), box-shadow 260ms ease, border-color 200ms ease; }
+.card-lift:hover { transform: translateY(-3px); box-shadow: 0 10px 28px -12px rgba(6, 78, 59, 0.22); }
+
+/* Marquee ticker: keep it quiet and readable */
+@keyframes ticker { from { transform: translateX(0); } to { transform: translateX(-50%); } }
+.ticker-track { display: inline-flex; animation: ticker 60s linear infinite; }
+.ticker-track:hover { animation-play-state: paused; }
+[dir="rtl"] .ticker-track { animation-direction: reverse; }
+
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  .js-reveal [data-reveal] { opacity: 1 !important; transform: none !important; transition: none !important; }
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
+
+/* Letter-spacing breaks Bengali and Arabic letters apart (joined letters and conjuncts split into
+   pieces, e.g. "প ব ি ত্র"). Keep the spacing only for Latin text. */
+html[lang="bn"] [class*="tracking-"]:not(:lang(en)),
+html[lang="ar"] [class*="tracking-"]:not(:lang(en)),
+[class*="tracking-"]:lang(bn),
+[class*="tracking-"]:lang(ar) {
+  letter-spacing: normal;
+}
