@@ -17,8 +17,9 @@ import { AiTelegramSettings } from '../components/admin/AiTelegramSettings';
 import { UserManagement } from '../components/admin/UserManagement';
 import { AnalyticsDashboard } from '../components/admin/AnalyticsDashboard';
 import { AdminSettings } from '../components/admin/AdminSettings';
-import { SecurityVerification } from '../components/admin/SecurityVerification';
-import { DeploymentGuide } from '../components/admin/DeploymentGuide';
+// hidden from the dashboard for now (files kept): নিরাপত্তা, রিলিজ ও ডেপ্লয়
+// import { SecurityVerification } from '../components/admin/SecurityVerification';
+// import { DeploymentGuide } from '../components/admin/DeploymentGuide';
 import { Post } from '../types/database';
 import {
   testSupabaseConnection,
@@ -385,8 +386,9 @@ export const AdminPage: React.FC<AdminPageProps> = ({ onExitAdmin }) => {
           {currentView === 'users' && <UserManagement />}
           {currentView === 'analytics' && <AnalyticsDashboard />}
           {currentView === 'settings' && <AdminSettings />}
-          {currentView === 'security' && <SecurityVerification />}
-          {currentView === 'deployment' && <DeploymentGuide />}
+          {/* hidden for now: */}
+          {/* {currentView === 'security' && <SecurityVerification />} */}
+          {/* {currentView === 'deployment' && <DeploymentGuide />} */}
         </main>
       </div>
     </div>

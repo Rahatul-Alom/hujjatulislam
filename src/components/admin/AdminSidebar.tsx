@@ -76,8 +76,9 @@ export const ADMIN_GROUPS: { title: string; items: Item[] }[] = [
     items: [
       { id: 'settings', label: 'ওয়েবসাইট সেটিংস', icon: Settings },
       { id: 'ai', label: 'AI ও টেলিগ্রাম', icon: Bot },
-      { id: 'security', label: 'নিরাপত্তা', icon: Shield },
-      { id: 'deployment', label: 'রিলিজ ও ডেপ্লয়', icon: Rocket },
+      // hidden from the dashboard for now (screens are kept in the code, see AdminPage.tsx)
+      // { id: 'security', label: 'নিরাপত্তা', icon: Shield },
+      // { id: 'deployment', label: 'রিলিজ ও ডেপ্লয়', icon: Rocket },
     ],
   },
 ];
