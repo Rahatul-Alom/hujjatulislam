@@ -190,7 +190,7 @@ export const TranslationAssistant: React.FC<Props> = ({ translations, activeLang
           <p className="flex items-start gap-1.5 p-2.5 bg-amber-50 border border-amber-200 text-amber-900 text-xs rounded-xs">
             <AlertTriangle className="w-3.5 h-3.5 mt-0.5 shrink-0" />
             <span>
-              এটি মেশিন/AI-জেনারেটেড। <strong>কুরআনের আয়াত, হাদীছ শরীফের উদ্ধৃতি, রেফারেন্স নম্বর ও ধর্মীয় বিষয় প্রকাশের আগে নিজে যাচাই করুন।</strong> প্রতিটি ভাষার ট্যাবে গিয়ে পড়ে নিন, তারপর সেভ করুন।
+              এটি মেশিন/AI-জেনারেটেড। <strong>পবিত্র কুরআন শরীফের আয়াত, হাদীছ শরীফের উদ্ধৃতি, রেফারেন্স নম্বর ও ধর্মীয় বিষয় প্রকাশের আগে নিজে যাচাই করুন।</strong> প্রতিটি ভাষার ট্যাবে গিয়ে পড়ে নিন, তারপর সেভ করুন।
             </span>
           </p>
           {notes.map((n) => (

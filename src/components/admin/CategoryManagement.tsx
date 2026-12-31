@@ -221,7 +221,7 @@ export const CategoryManagement: React.FC = () => {
                     required
                     value={nameBn}
                     onChange={(e) => setNameBn(e.target.value)}
-                    placeholder="কুরআনের তাদাব্বুর"
+                    placeholder="পবিত্র কুরআন শরীফ উনার অনুবাদ"
                     className="w-full px-3 py-2 border border-stone-200 rounded-md focus:outline-none focus:border-emerald-800"
                   />
                 </div>

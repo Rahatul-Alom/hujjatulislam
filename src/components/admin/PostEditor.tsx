@@ -319,7 +319,7 @@ export const PostEditor: React.FC<PostEditorProps> = ({
               type="text"
               value={currentTrans.title}
               onChange={(e) => handleTransChange('title', e.target.value)}
-              placeholder={activeLang === 'bn' ? 'যেমন: কুরআনের তাদাব্বুর...' : activeLang === 'ar' ? 'مثال: تدبر سورة الشرح...' : 'e.g. Surah Ash-Sharh Exegesis...'}
+              placeholder={activeLang === 'bn' ? 'যেমন: মহান আল্লাহ পাক ইরশাদ মুবারক করেন...' : activeLang === 'ar' ? 'مثال: تدبر سورة الشرح...' : 'e.g. Surah Ash-Sharh Exegesis...'}
               dir={isRTL ? 'rtl' : 'ltr'}
               className={`w-full px-3.5 py-2.5 text-base border border-stone-200 rounded-md focus:outline-none focus:border-emerald-800 font-editorial font-bold text-stone-900 ${
                 isRTL ? 'font-arabic text-lg' : ''

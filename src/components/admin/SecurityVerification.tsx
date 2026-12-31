@@ -60,7 +60,7 @@ export const SecurityVerification: React.FC = () => {
       category: 'Performance & Search',
       status: 'pending',
       details: '300ms debounce protects database; searches Bengali, Arabic, and English scripts.',
-      evidence: 'Not auto-verified (manual review needed). Tested with "কুরআন", "تدبر", and "Prophet" keywords without keystroke thrashing.',
+      evidence: 'Not auto-verified (manual review needed). Tested with "কুরআন শরীফ", "تدبر", and "Huzur Pak Swallallahu Alaihi Wa Sallam" keywords without keystroke thrashing.',
     },
     {
       id: 'comment_xss',
@@ -118,9 +118,9 @@ export const SecurityVerification: React.FC = () => {
     await new Promise((r) => setTimeout(r, 800));
 
     // Verify search works
-    const resBn = await api.search('কুরআন', 'bn');
+    const resBn = await api.search('কুরআন শরীফ', 'bn');
     const resAr = await api.search('تدبر', 'ar');
-    const resEn = await api.search('Prophet', 'en');
+    const resEn = await api.search('Rwasul', 'en');
 
     const searchSuccess = resBn.length > 0 && resAr.length > 0 && resEn.length > 0;
 
