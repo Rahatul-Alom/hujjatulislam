@@ -81,7 +81,8 @@ export async function chatProviders(): Promise<{ provider: AiProvider; key: stri
   return order.filter((p) => keys[p]).map((p) => ({ provider: p, key: keys[p] as string, model: setting.models[p] }));
 }
 
-const MAX_OUT = 1500;
+// newer models (Gemini 2.5, GPT-5, o-series) spend part of this budget on hidden reasoning, so keep it roomy
+const MAX_OUT = 4096;
 
 async function openaiChat(system: string, messages: ChatTurn[], key: string, model: string): Promise<ChatResult> {
   const res = await fetch(process.env.OPENAI_ENDPOINT || 'https://api.openai.com/v1/chat/completions', {
@@ -113,8 +114,35 @@ async function geminiChat(system: string, messages: ChatTurn[], key: string, mod
   if (json?.promptFeedback?.blockReason) return { ok: false, reason: 'refusal' };
   const cand = json?.candidates?.[0];
   if (cand?.finishReason === 'SAFETY' || cand?.finishReason === 'PROHIBITED_CONTENT') return { ok: false, reason: 'refusal' };
-  const text = (cand?.content?.parts || []).map((p: any) => p?.text || '').join('').trim();
-  return text ? { ok: true, text } : { ok: false, reason: 'error', message: 'empty answer' };
+  const text = (cand?.content?.parts || []).filter((p: any) => !p?.thought).map((p: any) => p?.text || '').join('').trim();
+  return text ? { ok: true, text } : { ok: false, reason: 'error', message: `empty answer (${cand?.finishReason || 'no candidate'})` };
+}
+
+function callProvider(provider: AiProvider, system: string, messages: ChatTurn[], key: string, model: string): Promise<ChatResult> {
+  return provider === 'claude'
+    ? claudeChat(system, messages, { key, model, endpoint: process.env.ANTHROPIC_ENDPOINT || 'https://api.anthropic.com/v1/messages' })
+    : provider === 'openai'
+      ? openaiChat(system, messages, key, model)
+      : geminiChat(system, messages, key, model);
+}
+
+/** Admin "test" button: ask every provider that has a key, report each one's answer or exact error. */
+export async function testProviders(): Promise<{ provider: AiProvider; model: string; ok: boolean; message: string }[]> {
+  cache = null; // read the keys and settings fresh
+  const { keys, setting } = await load();
+  const out: { provider: AiProvider; model: string; ok: boolean; message: string }[] = [];
+  await Promise.all(
+    AI_PROVIDERS.filter((p) => keys[p]).map(async (provider) => {
+      const model = setting.models[provider];
+      try {
+        const r = await callProvider(provider, 'Reply with one short sentence.', [{ role: 'user', content: 'Say assalamu alaikum.' }], keys[provider] as string, model);
+        out.push({ provider, model, ok: r.ok, message: r.ok ? r.text.slice(0, 200) : r.reason === 'refusal' ? 'refused' : r.message || 'error' });
+      } catch (e: any) {
+        out.push({ provider, model, ok: false, message: String(e?.message || e) });
+      }
+    }),
+  );
+  return out.sort((a, b) => AI_PROVIDERS.indexOf(a.provider) - AI_PROVIDERS.indexOf(b.provider));
 }
 
 /** Ask the providers in order; the first answer wins. A refusal is final (another model won't be asked). */
@@ -124,12 +152,7 @@ export async function askAssistant(system: string, messages: ChatTurn[]): Promis
   let last: ChatResult = { ok: false, reason: 'error', message: 'no provider answered' };
   for (const { provider, key, model } of list) {
     try {
-      const res =
-        provider === 'claude'
-          ? await claudeChat(system, messages, { key, model, endpoint: process.env.ANTHROPIC_ENDPOINT || 'https://api.anthropic.com/v1/messages' })
-          : provider === 'openai'
-            ? await openaiChat(system, messages, key, model)
-            : await geminiChat(system, messages, key, model);
+      const res = await callProvider(provider, system, messages, key, model);
       if (res.ok || res.reason === 'refusal') return res;
       console.warn(`[chat] ${provider} failed:`, res.message);
       last = res;

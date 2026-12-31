@@ -1,8 +1,9 @@
 'use client';
 
 import React, { useCallback, useEffect, useState } from 'react';
-import { Bot, Send, KeyRound, Check, Trash2, Loader2, AlertTriangle, Search } from 'lucide-react';
+import { Bot, Send, KeyRound, Check, Trash2, Loader2, AlertTriangle, Search, FlaskConical, XCircle, CheckCircle2 } from 'lucide-react';
 import { api } from '../../lib/api';
+import { supabase } from '../../lib/supabase';
 import { AI_PROVIDERS, AI_SETTING_KEY, DEFAULT_AI_MODELS, normalizeAiSetting, type AiAssistantSetting, type AiProvider } from '../../lib/aiSetting';
 
 const PROVIDER_INFO: Record<AiProvider, { name: string; secret: string; where: string; whereUrl: string }> = {
@@ -89,6 +90,29 @@ export const AiTelegramSettings: React.FC = () => {
   const [savingAi, setSavingAi] = useState(false);
   const [aiSaved, setAiSaved] = useState(false);
   const [server, setServer] = useState<{ ai: boolean; store: boolean } | null>(null);
+
+  const [testing, setTesting] = useState(false);
+  const [testRes, setTestRes] = useState<{ provider: AiProvider; model: string; ok: boolean; message: string }[] | null>(null);
+  const [testErr, setTestErr] = useState('');
+
+  /** Ask every AI that has a key and show its exact answer or error. */
+  const testAi = async () => {
+    setTesting(true);
+    setTestRes(null);
+    setTestErr('');
+    try {
+      const { data } = await supabase.auth.getSession();
+      const res = await fetch('/api/chat/test', { method: 'POST', headers: { Authorization: `Bearer ${data.session?.access_token || ''}` } });
+      const j = await res.json().catch(() => ({}));
+      if (!res.ok) throw new Error(j?.error || `HTTP ${res.status}`);
+      if (!j.results?.length) setTestErr(j.store ? 'কোনো AI-এর কী সংরক্ষণ করা নেই।' : 'সার্ভার কী পড়তে পারছে না (SUPABASE_SERVICE_ROLE_KEY নেই)।');
+      setTestRes(j.results || []);
+    } catch (e: any) {
+      setTestErr(e?.message || 'পরীক্ষা করা যায়নি');
+    } finally {
+      setTesting(false);
+    }
+  };
 
   const [tgBusy, setTgBusy] = useState('');
   const [tgMsg, setTgMsg] = useState<{ ok: boolean; text: string } | null>(null);
@@ -254,6 +278,28 @@ export const AiTelegramSettings: React.FC = () => {
             </div>
           ))}
           <p className="text-[12px] text-stone-500">কী বদলানোর পর চ্যাটে কার্যকর হতে এক মিনিট পর্যন্ত লাগতে পারে।</p>
+
+          <div className="pt-2 space-y-3">
+            <button type="button" onClick={testAi} disabled={testing} className={`${btnCls} border border-emerald-800 text-emerald-900 hover:bg-emerald-50`}>
+              {testing ? <Loader2 className="w-3.5 h-3.5 animate-spin" /> : <FlaskConical className="w-3.5 h-3.5" />} AI পরীক্ষা করুন
+            </button>
+            {testErr && <p className="text-[13px] text-rose-700">{testErr}</p>}
+            {testRes && testRes.length > 0 && (
+              <ul className="divide-y divide-stone-100 border border-stone-200 rounded-lg text-[13px]">
+                {testRes.map((r) => (
+                  <li key={r.provider} className="flex items-start gap-2.5 px-3 py-2.5">
+                    {r.ok ? <CheckCircle2 className="w-4 h-4 text-emerald-700 mt-0.5 shrink-0" /> : <XCircle className="w-4 h-4 text-rose-600 mt-0.5 shrink-0" />}
+                    <div className="min-w-0">
+                      <p className="font-semibold text-stone-800">
+                        {PROVIDER_INFO[r.provider].name} <span className="font-mono font-normal text-stone-500" dir="ltr">({r.model})</span>
+                      </p>
+                      <p className={`break-words ${r.ok ? 'text-stone-600' : 'text-rose-700'}`} dir="ltr">{r.ok ? `কাজ করছে: ${r.message}` : r.message}</p>
+                    </div>
+                  </li>
+                ))}
+              </ul>
+            )}
+          </div>
         </div>
       </section>
 
