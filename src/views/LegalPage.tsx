@@ -15,7 +15,7 @@ type Doc = { intro: string; sections: Section[]; updated: string; contact: strin
 const PRIVACY: Record<'bn' | 'en' | 'ar', Doc> = {
   bn: {
     intro:
-      'হুজ্জাতুল ইসলাম (حجة الإسلام) একটি অলাভজনক দ্বীনি জ্ঞানভিত্তিক ওয়েবসাইট। পাঠকের গোপনীয়তা রক্ষা আমরা আমানত মনে করি। এই নীতিতে জানানো হলো আমরা কোন তথ্য নিই, কেন নিই, কতদিন রাখি এবং এ বিষয়ে আপনার কী অধিকার আছে।',
+      'হুজ্জাতুল ইসলাম (حجة الإسلام) একটি দ্বীনি জ্ঞানভিত্তিক ওয়েবসাইট। পাঠকের গোপনীয়তা রক্ষা আমরা আমানত মনে করি। এই নীতিতে জানানো হলো আমরা কোন তথ্য নিই, কেন নিই, কতদিন রাখি এবং এ বিষয়ে আপনার কী অধিকার আছে।',
     sections: [
       {
         h: '১. বিজ্ঞাপন সংক্রান্ত',
@@ -90,7 +90,7 @@ const PRIVACY: Record<'bn' | 'en' | 'ar', Doc> = {
   },
   en: {
     intro:
-      'Hujjatul Islam (حجة الإسلام) is a non-profit website of Islamic knowledge. We regard protecting our readers’ privacy as a trust (amanah). This policy explains what information we collect, why we collect it, how long we keep it and what rights you have.',
+      'Hujjatul Islam (حجة الإسلام) is a website of Islamic knowledge. We regard protecting our readers’ privacy as a trust (amanah). This policy explains what information we collect, why we collect it, how long we keep it and what rights you have.',
     sections: [
       {
         h: '1. About advertising',
@@ -165,7 +165,7 @@ const PRIVACY: Record<'bn' | 'en' | 'ar', Doc> = {
   },
   ar: {
     intro:
-      'حجة الإسلام موقع علمي شرعي غير ربحي، ونَعُدّ حماية خصوصية القرّاء أمانة. توضّح هذه السياسة ما نجمعه من معلومات، ولماذا نجمعها، ومدة الاحتفاظ بها، وما لك من حقوق في ذلك.',
+      'حجة الإسلام موقع علمي شرعي ، ونَعُدّ حماية خصوصية القرّاء أمانة. توضّح هذه السياسة ما نجمعه من معلومات، ولماذا نجمعها، ومدة الاحتفاظ بها، وما لك من حقوق في ذلك.',
     sections: [
       {
         h: '١. بخصوص الإعلانات',

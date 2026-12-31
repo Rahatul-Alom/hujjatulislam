@@ -115,8 +115,8 @@ export const Header: React.FC<HeaderProps> = ({ onOpenSearch, categories = [] })
     currentPath === '/categories' || (currentPath.startsWith('/category/') && !pinnedPaths.includes(currentPath));
 
   const pill = (active: boolean, display = 'inline-flex') =>
-    `relative ${display} items-center gap-1.5 px-3 py-2 rounded-full whitespace-nowrap transition-colors ${
-      active ? 'bg-emerald-50 text-emerald-900 font-semibold ring-1 ring-emerald-100' : 'text-stone-700 hover:text-emerald-900 hover:bg-stone-50'
+    `relative ${display} items-center gap-1.5 px-3 py-2 rounded-full whitespace-nowrap font-bold transition-colors ${
+      active ? 'bg-emerald-50 text-emerald-900 ring-1 ring-emerald-100' : 'text-stone-700 hover:text-emerald-900 hover:bg-stone-50'
     }`;
   const dropPanel = `anim-slide-down absolute top-full mt-2 bg-white border border-stone-200 rounded-xl shadow-xl p-2 z-50 ${start}`;
 
