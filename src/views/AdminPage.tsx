@@ -150,7 +150,7 @@ export const AdminPage: React.FC<AdminPageProps> = ({ onExitAdmin }) => {
 
           <div className="flex items-center gap-3">
             {/* Database Live Status Badge */}
-            <button
+            {/* <button
               onClick={() => {
                 setDbModalOpen(true);
                 checkConnection();
@@ -175,7 +175,7 @@ export const AdminPage: React.FC<AdminPageProps> = ({ onExitAdmin }) => {
                       ? 'Supabase Offline'
                       : 'Supabase Demo Mode'}
               </span>
-            </button>
+            </button> */}
 
 
             <button
