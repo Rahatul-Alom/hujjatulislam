@@ -18,10 +18,10 @@ const PRIVACY: Record<'bn' | 'en' | 'ar', Doc> = {
       'হুজ্জাতুল ইসলাম (حجة الإسلام) একটি অলাভজনক দ্বীনি জ্ঞানভিত্তিক ওয়েবসাইট। পাঠকের গোপনীয়তা রক্ষা আমরা আমানত মনে করি। এই নীতিতে জানানো হলো আমরা কোন তথ্য নিই, কেন নিই, কতদিন রাখি এবং এ বিষয়ে আপনার কী অধিকার আছে।',
     sections: [
       {
-        h: '১. যা আমরা করি না',
+        h: '১. বিজ্ঞাপন সংক্রান্ত',
         p: [
-          'এই সাইটে কোনো বিজ্ঞাপন নেই। আমরা কারো ব্যক্তিগত তথ্য বিক্রি করি না, ভাড়া দিই না বা বিজ্ঞাপনদাতাকে দিই না।',
-          'Google Analytics, Facebook Pixel বা এ ধরনের কোনো তৃতীয় পক্ষের ট্র্যাকার আমরা ব্যবহার করি না।',
+          'এই সাইটে টি সম্পূর্ণ দ্বীনি ইলিম-তা’লীম এর উদ্দেশ্যে বানানো। এখানে যে কোন ধরনের আর্থিক অংশগ্রহনের মাধ্যমে ছদক্বায়ে জারিয়ার নেকী হাছিল করুন। আমরা শুধুমাত্র শরীয়তসম্মত হালাল প্রতিষ্ঠানের বিজ্ঞাপন গ্রহণ করে থাকি, কোন ধরনের হারাম,নিষিদ্ধ, ক্ষতিকর প্রতিষ্ঠানের বিজ্ঞাপন নেয়া হয় না। এবং প্রানীর ছবি ও ভিডিও যুক্ত কোন বিজ্ঞাপন প্রদর্শন করা হয় না।',
+          'আনপার হালাল প্রতিষ্ঠানের বিজ্ঞাপন দিতে সরাসরি পরিচালকের সাথে যোগাযোগ করুন।',
         ],
       },
       {
@@ -60,19 +60,19 @@ const PRIVACY: Record<'bn' | 'en' | 'ar', Doc> = {
       {
         h: '৭. AI সহকারী (লাইভ চ্যাট)',
         p: [
-          'লাইভ চ্যাটের AI সহকারীকে যা লেখেন, উত্তর তৈরির জন্য তা আমাদের নির্বাচিত AI সেবায় (Anthropic Claude, OpenAI ChatGPT অথবা Google Gemini) পাঠানো হয়। আমাদের সার্ভারে এই কথোপকথন সংরক্ষণ করা হয় না, তবে সংশ্লিষ্ট AI সেবা তাদের নিজস্ব নীতি অনুযায়ী কিছু সময় রাখতে পারে।',
+          'লাইভ চ্যাটের AI সহকারীকে যা লেখেন, উত্তর তৈরির জন্য তা আমাদের নির্বাচিত AI সেবায় পাঠানো হয়। আমাদের সার্ভারে এই কথোপকথন সংরক্ষণ করা হয় না, তবে সংশ্লিষ্ট AI সেবা তাদের নিজস্ব নীতি অনুযায়ী কিছু সময় রাখতে পারে। এবং ইসলামিক প্রশ্ন ছাড়া আর কিছুর উত্তর দেয় না।',
           'তাই চ্যাটে মোবাইল নম্বর, পাসওয়ার্ড, অসুস্থতার বিবরণের মতো ব্যক্তিগত বা গোপন তথ্য লিখবেন না।',
         ],
       },
       {
         h: '৮. যেসব সেবা আমরা ব্যবহার করি',
         p: [
-          'সাইটটি চালাতে কিছু বিশ্বস্ত সেবা ব্যবহার করা হয়: Supabase (ডাটাবেস ও লগইন), হোস্টিং প্রতিষ্ঠান (যেমন Vercel), Google (Google দিয়ে লগইন), Telegram (অ্যাডমিনকে নোটিফিকেশন) এবং উপরে উল্লেখিত AI সেবা। এরা শুধু তাদের কাজের জন্য যতটুকু দরকার ততটুকু তথ্যই পায়।',
+          'সাইটটি চালাতে কিছু বিশ্বস্ত সেবা ব্যবহার করা হয়: Google (Google দিয়ে লগইন), Telegram (অ্যাডমিনকে নোটিফিকেশন) এবং উপরে উল্লেখিত AI সেবা। এরা শুধু তাদের কাজের জন্য যতটুকু দরকার ততটুকু তথ্যই পায়।',
         ],
       },
       {
         h: '৯. তথ্যের নিরাপত্তা',
-        p: ['সব যোগাযোগ HTTPS দিয়ে এনক্রিপ্ট করা। ডাটাবেসে প্রতিটি টেবিলে আলাদা অনুমতির নিয়ম আছে, যাতে কেউ অন্যের ব্যক্তিগত তথ্য দেখতে না পারে। তবু ইন্টারনেটে কোনো ব্যবস্থাই শতভাগ নিরাপদ নয়।'],
+        p: ['সব যোগাযোগ HTTPS দিয়ে এনক্রিপ্ট করা। যাতে কেউ অন্যের ব্যক্তিগত তথ্য দেখতে না পারে। তবু ইন্টারনেটে কোনো ব্যবস্থাই শতভাগ নিরাপদ নয়।'],
       },
       {
         h: '১০. আপনার অধিকার',
@@ -81,56 +81,162 @@ const PRIVACY: Record<'bn' | 'en' | 'ar', Doc> = {
         ],
       },
       {
-        h: '১১. শিশুদের গোপনীয়তা',
-        p: ['১৩ বছরের কম বয়সীরা অভিভাবকের অনুমতি ছাড়া অ্যাকাউন্ট খুলবে না বা প্রশ্ন পাঠাবে না। এমন কোনো তথ্য আমাদের কাছে এসেছে জানলে তা মুছে ফেলা হবে।'],
-      },
-      {
-        h: '১২. নীতির পরিবর্তন',
+        h: '১১. নীতির পরিবর্তন',
         p: ['প্রয়োজনে এই নীতি হালনাগাদ করা হতে পারে। বড় কোনো পরিবর্তন হলে সাইটে জানানো হবে। নিচে সর্বশেষ হালনাগাদের তারিখ দেওয়া আছে।'],
       },
     ],
-    updated: 'সর্বশেষ হালনাগাদ: ৩০ ডিসেম্বর ২০২৬',
+    updated: 'সর্বশেষ হালনাগাদ: ৩১ ডিসেম্বর ২০২৬',
     contact: 'প্রশ্ন বা অনুরোধের জন্য যোগাযোগ পাতা দেখুন',
   },
   en: {
     intro:
-      'Hujjatul Islam (حجة الإسلام) is a non-profit Islamic knowledge website. We treat our readers’ privacy as a trust (amanah). This policy explains what we collect, why, how long we keep it and what rights you have.',
+      'Hujjatul Islam (حجة الإسلام) is a non-profit website of Islamic knowledge. We regard protecting our readers’ privacy as a trust (amanah). This policy explains what information we collect, why we collect it, how long we keep it and what rights you have.',
     sections: [
-      { h: '1. What we don’t do', p: ['There are no ads on this site. We never sell, rent or share personal data with advertisers, and we use no third-party trackers such as Google Analytics or Facebook Pixel.'] },
       {
-        h: '2. Visitor counting (no cookies)',
+        h: '1. About advertising',
         p: [
-          'To know how many people read the site and which articles are read most, we record only the page address and the site language. No cookie or identifier is stored on your device.',
-          'To count each reader once per day, our database combines your IP address, browser name and a secret value (salt) that changes every day into an anonymous code (hash). Only that code is kept; the IP address is never stored. Salts are deleted within two days, so the code can’t later be traced to anyone or linked across days.',
-          'Bots, automated browsers and pages open for less than three seconds are not counted. If your browser sends “Do Not Track” or “Global Privacy Control”, you are not counted at all. Counting data is deleted after 13 months.',
+          'This site was made purely for the purpose of teaching and spreading Islamic knowledge. Earn the reward of sadaqah jariyah (ongoing charity) by taking part financially in any way. We accept advertisements only from Shariah-compliant, halal businesses; we do not accept advertisements from any haram, prohibited or harmful business. No advertisement containing pictures or videos of living beings is shown.',
+          'To advertise your halal business, contact the director directly.',
         ],
       },
-      { h: '3. Cookies and browser storage', p: ['Only what the site needs is kept in your browser: your sign-in session when you log in and a few preferences you choose (such as language or your city for prayer times). None of it is used for tracking.'] },
-      { h: '4. Accounts', p: ['An account needs your name, e-mail and a password (stored encrypted; we can’t see it). Signing in with Google gives us only your name, e-mail and profile picture. Your e-mail is used only for sign-in, password recovery and essential notices.'] },
-      { h: '5. Comments and likes', p: ['Comments are public under your display name. Likes are linked to your account so each person can like a post once.'] },
-      { h: '6. Questions (Q&A)', p: ['A question needs your name, mobile number, address and the question. Only the answering scholar and admins see them, and admins are also notified of new questions by Telegram. When an answer is published your number and address are never shown, and your name is hidden if you asked for that.'] },
-      { h: '7. AI assistant (live chat)', p: ['What you type to the AI assistant is sent to our chosen AI provider (Anthropic Claude, OpenAI ChatGPT or Google Gemini) to write the answer. We don’t store these chats on our server, but the provider may keep them for a time under its own policy. Please don’t share private details in the chat.'] },
-      { h: '8. Services we use', p: ['Supabase (database and sign-in), our hosting provider (such as Vercel), Google (Google sign-in), Telegram (admin notifications) and the AI providers above. Each receives only what its job needs.'] },
-      { h: '9. Security', p: ['All traffic is encrypted with HTTPS, and every database table has access rules so no one can read another person’s private data. No system on the internet is completely secure, however.'] },
-      { h: '10. Your rights', p: ['Contact us to see the data we hold about you, correct it, or delete your account and all its data.'] },
-      { h: '11. Children', p: ['Children under 13 should not create an account or send questions without a parent’s permission. We delete such data when we learn of it.'] },
-      { h: '12. Changes', p: ['We may update this policy; important changes will be announced on the site.'] },
+      {
+        h: '2. Visitor counting (without cookies)',
+        p: [
+          'To know how many readers visit the site and which articles are read most, we record only the page address and the site language. No cookie or identifier is stored on your device for this.',
+          'To count each reader once per day, our database combines your IP address, your browser’s name and a secret value (salt) that changes every day into an anonymous code (hash). Only this code is kept; the IP address is not stored anywhere. Salts are deleted within two days, so the code can never later be used to recognise anyone or to link one day with another.',
+          'Bots and automated browsers are not counted, nor is a page that stays open for less than three seconds. If “Do Not Track” or “Global Privacy Control” is turned on in your browser, you are not counted at all.',
+          'Counting data is kept for at most 13 months and is then deleted automatically.',
+        ],
+      },
+      {
+        h: '3. Cookies and browser storage',
+        p: [
+          'Only what is strictly needed to run the site is kept in your browser: your sign-in session when you log in, and a few preferences you choose (such as the language or your city for prayer times). These are not used for tracking, so no separate consent is asked for them. You can delete them at any time from your browser’s settings.',
+        ],
+      },
+      {
+        h: '4. Accounts',
+        p: [
+          'When you create an account, your name, e-mail and password are collected. The password is stored encrypted; even we cannot see it. If you sign in with Google, we receive only your name, e-mail and profile picture from Google.',
+          'Your e-mail is used only for signing in, recovering your password and contacting you when truly necessary, never for promotion.',
+        ],
+      },
+      {
+        h: '5. Comments and likes',
+        p: ['Your comments are published for everyone together with your display name. Which articles you have liked is kept with your account, so that each person can like an article only once.'],
+      },
+      {
+        h: '6. Questions and answers (Suwal-Jawab)',
+        p: [
+          'When you send a question, your name, mobile number, address and the question are collected. Only the answering scholar and the admins can see them. When a new question arrives, the admin is also notified by a Telegram message.',
+          'When a question is published with its answer, your mobile number and address are never published. If you ask for your name to be kept hidden, your name is not published either.',
+        ],
+      },
+      {
+        h: '7. AI assistant (live chat)',
+        p: [
+          'What you write to the live-chat AI assistant is sent to the AI service we have chosen so that it can write the answer. These conversations are not stored on our server, but the AI service may keep them for some time under its own policy. The assistant answers nothing except Islamic questions.',
+          'So please do not write personal or private information in the chat, such as your mobile number, passwords or details of an illness.',
+        ],
+      },
+      {
+        h: '8. Services we use',
+        p: [
+          'A few trusted services are used to run the site: Google (signing in with Google), Telegram (notifications to the admin) and the AI service mentioned above. Each receives only as much information as its task needs.',
+        ],
+      },
+      {
+        h: '9. Information security',
+        p: ['All communication is encrypted with HTTPS, so that no one can see another person’s private information. Even so, no system on the internet is one hundred percent secure.'],
+      },
+      {
+        h: '10. Your rights',
+        p: [
+          'If you want to know what information we hold about you, have a mistake corrected, or have your account and all its information deleted, please contact us. We will act within a reasonable time.',
+        ],
+      },
+      {
+        h: '11. Changes to this policy',
+        p: ['This policy may be updated when needed. Any major change will be announced on the site. The date of the latest update is given above.'],
+      },
     ],
-    updated: 'Last updated: 30 December 2026',
+    updated: 'Last updated: 31 December 2026',
     contact: 'For questions or requests, see the contact page',
   },
   ar: {
-    intro: 'حجة الإسلام موقع علمي إسلامي غير ربحي، ونَعُدّ خصوصية القرّاء أمانة. توضح هذه السياسة ما نجمعه ولماذا ومدة الاحتفاظ به وحقوقك.',
+    intro:
+      'حجة الإسلام موقع علمي شرعي غير ربحي، ونَعُدّ حماية خصوصية القرّاء أمانة. توضّح هذه السياسة ما نجمعه من معلومات، ولماذا نجمعها، ومدة الاحتفاظ بها، وما لك من حقوق في ذلك.',
     sections: [
-      { h: '١. ما لا نفعله', p: ['لا إعلانات في الموقع، ولا نبيع البيانات الشخصية أو نشاركها، ولا نستخدم أدوات تتبّع من أطراف ثالثة.'] },
-      { h: '٢. عدّ الزوّار دون ملفات تعريف الارتباط', p: ['نسجّل عنوان الصفحة ولغة الموقع فقط، دون حفظ أي ملف أو معرّف على جهازك. لعدّ القارئ مرة واحدة يوميًا تُنشئ قاعدة البيانات رمزًا مجهولًا من عنوان IP واسم المتصفح وقيمة سرية تتغير يوميًا، ولا يُحفظ عنوان IP نفسه، وتُحذف القيمة السرية خلال يومين. لا تُعدّ الروبوتات ولا الصفحات المفتوحة أقل من ثلاث ثوانٍ، ونحترم إعداد «عدم التتبّع». تُحذف بيانات العدّ بعد ١٣ شهرًا.'] },
-      { h: '٣. الحسابات والتعليقات', p: ['يتطلب الحساب الاسم والبريد وكلمة مرور مشفّرة. التعليقات عامة باسمك المعروض.'] },
-      { h: '٤. الأسئلة', p: ['يُطلب الاسم ورقم الجوال والعنوان والسؤال، ولا يراها إلا المجيب والمشرفون (ويُبلَّغ المشرف عبر تيليجرام). لا يُنشر رقمك ولا عنوانك أبدًا.'] },
-      { h: '٥. المساعد الذكي', p: ['تُرسل رسائلك إلى مزوّد الذكاء الاصطناعي المختار (Claude أو ChatGPT أو Gemini) لكتابة الرد، ولا نحفظ المحادثات على خادمنا. لا تكتب معلومات خاصة.'] },
-      { h: '٦. حقوقك', p: ['تواصل معنا للاطلاع على بياناتك أو تصحيحها أو حذف حسابك.'] },
+      {
+        h: '١. بخصوص الإعلانات',
+        p: [
+          'أُنشئ هذا الموقع لغرض تعليم العلم الشرعي ونشره فحسب. فاكسب أجر الصدقة الجارية بالمشاركة المالية فيه بأي وجه من الوجوه. ولا نقبل الإعلانات إلا من المؤسسات الحلال الموافقة للشريعة، ولا نقبل إعلانات أي مؤسسة محرّمة أو ممنوعة أو ضارّة، ولا نعرض أي إعلان يحتوي على صور أو مقاطع فيديو لذوات الأرواح.',
+          'للإعلان عن مؤسستك الحلال تواصل مع المدير مباشرة.',
+        ],
+      },
+      {
+        h: '٢. عدّ الزوّار (دون ملفات تعريف الارتباط)',
+        p: [
+          'لمعرفة عدد القرّاء الذين يزورون الموقع وأي المقالات أكثر قراءة، لا نسجّل إلا عنوان الصفحة ولغة الموقع، ولا يُحفظ لذلك أي ملف تعريف ارتباط أو معرّف على جهازك.',
+          'ولعدّ القارئ مرة واحدة في اليوم، تُنشئ قاعدة بياناتنا رمزًا مجهول الهوية (تجزئة) من عنوان IP الخاص بك واسم متصفحك وقيمة سرية تتغيّر كل يوم. ولا يُحفظ إلا هذا الرمز، ولا يُخزَّن عنوان IP في أي مكان. وتُحذف القيمة السرية خلال يومين، فلا يمكن بعد ذلك التعرّف على أحد من هذا الرمز ولا ربط يوم بآخر.',
+          'لا تُعدّ الروبوتات ولا المتصفحات الآلية، ولا الصفحة التي تبقى مفتوحة أقل من ثلاث ثوانٍ. وإذا كان إعداد «عدم التتبّع» أو «التحكّم العام في الخصوصية» مفعّلًا في متصفحك فلا تُعدّ إطلاقًا.',
+          'تُحفظ بيانات العدّ ثلاثة عشر شهرًا على الأكثر، ثم تُحذف تلقائيًا.',
+        ],
+      },
+      {
+        h: '٣. ملفات تعريف الارتباط وتخزين المتصفح',
+        p: [
+          'لا يُحفظ في متصفحك إلا ما لا بدّ منه لتشغيل الموقع: جلسة الدخول إذا سجّلت دخولك، وبعض التفضيلات التي تختارها (كاللغة ومدينتك لمواقيت الصلاة). وهذه لا تُستعمل للتتبّع، فلا يُطلب لها إذن مستقل، ويمكنك حذفها متى شئت من إعدادات المتصفح.',
+        ],
+      },
+      {
+        h: '٤. الحساب',
+        p: [
+          'عند إنشاء حساب يُؤخذ اسمك وبريدك الإلكتروني وكلمة المرور. وتُحفظ كلمة المرور مشفّرة فلا نستطيع نحن أنفسنا رؤيتها. وإذا دخلت بحساب Google فلا نحصل من Google إلا على اسمك وبريدك وصورة ملفك الشخصي.',
+          'يُستعمل البريد الإلكتروني للدخول واستعادة كلمة المرور والتواصل عند الضرورة فقط، لا للترويج.',
+        ],
+      },
+      {
+        h: '٥. التعليقات والإعجابات',
+        p: ['تُنشر تعليقاتك للجميع مع اسمك المعروض. ويُحفظ ما أعجبك من المقالات مع حسابك، حتى لا يُعجب الشخص الواحد بالمقالة إلا مرة واحدة.'],
+      },
+      {
+        h: '٦. السؤال والجواب',
+        p: [
+          'عند إرسال سؤال يُؤخذ اسمك ورقم جوالك وعنوانك والسؤال، ولا يراها إلا العالم المجيب والمشرفون. وعند وصول سؤال جديد يُبلَّغ المشرف أيضًا برسالة عبر تيليجرام.',
+          'إذا نُشر السؤال مع جوابه فلا يُنشر رقم جوالك ولا عنوانك أبدًا، وإذا طلبت إخفاء اسمك فلا يُنشر اسمك أيضًا.',
+        ],
+      },
+      {
+        h: '٧. المساعد الذكي (الدردشة المباشرة)',
+        p: [
+          'ما تكتبه للمساعد الذكي في الدردشة المباشرة يُرسل إلى خدمة الذكاء الاصطناعي التي اخترناها لكتابة الجواب. ولا تُحفظ هذه المحادثات على خادمنا، لكن قد تحتفظ بها خدمة الذكاء الاصطناعي مدةً وفق سياستها الخاصة. ولا يجيب المساعد إلا عن الأسئلة الإسلامية.',
+          'لذلك لا تكتب في الدردشة معلومات شخصية أو سرية، كرقم الجوال أو كلمات المرور أو تفاصيل المرض.',
+        ],
+      },
+      {
+        h: '٨. الخدمات التي نستخدمها',
+        p: [
+          'نستخدم لتشغيل الموقع بعض الخدمات الموثوقة: Google (الدخول بحساب Google)، وتيليجرام (إشعارات المشرف)، وخدمة الذكاء الاصطناعي المذكورة أعلاه. ولا تحصل كل منها إلا على ما تحتاجه من معلومات لأداء مهمتها.',
+        ],
+      },
+      {
+        h: '٩. أمن المعلومات',
+        p: ['جميع الاتصالات مشفّرة عبر HTTPS، حتى لا يطّلع أحد على المعلومات الخاصة لغيره. ومع ذلك فلا يوجد نظام على الإنترنت آمن مئة في المئة.'],
+      },
+      {
+        h: '١٠. حقوقك',
+        p: [
+          'إذا أردت معرفة المعلومات التي لدينا عنك، أو تصحيح خطأ فيها، أو حذف حسابك وجميع معلوماته، فتواصل معنا، وسنتخذ الإجراء في مدة معقولة.',
+        ],
+      },
+      {
+        h: '١١. تغيير السياسة',
+        p: ['قد تُحدَّث هذه السياسة عند الحاجة، وسيُعلن عن أي تغيير كبير في الموقع. وتاريخ آخر تحديث مذكور أعلاه.'],
+      },
     ],
-    updated: 'آخر تحديث: ٣٠ ديسمبر ٢٠٢٦',
-    contact: 'للاستفسار راجع صفحة التواصل',
+    updated: 'آخر تحديث: ٣١ ديسمبر ٢٠٢٦',
+    contact: 'للأسئلة أو الطلبات راجع صفحة التواصل',
   },
 };
 
@@ -201,30 +307,128 @@ const TERMS: Record<'bn' | 'en' | 'ar', Doc> = {
     contact: 'কোনো প্রশ্ন থাকলে যোগাযোগ পাতা দেখুন',
   },
   en: {
-    intro: 'By using Hujjatul Islam you agree to these terms. If you don’t agree, please don’t use the site.',
+    intro: 'By using the Hujjatul Islam website you agree to follow the terms and policies below. If you do not wish to accept them, please do not use the site.',
     sections: [
-      { h: '1. Purpose', p: ['The site shares Islamic knowledge in the light of the Quran and Sunnah, for education and general guidance. No article replaces a personal fatwa: for divorce, inheritance, contracts, medical matters or disputes, consult a qualified scholar.'] },
-      { h: '2. AI assistant', p: ['The live-chat AI assistant is an automated program, not a mufti or a person. Its answers can be wrong; don’t treat them as fatwas. Send important questions through the Q&A page.'] },
-      { h: '3. Accounts', p: ['Use your real name and e-mail, keep your password secret and don’t impersonate anyone. Accounts that break these rules may be suspended or closed.'] },
-      { h: '4. Comments and conduct', p: ['Keep comments courteous. Not allowed: abuse or vulgarity; attacks on any person, scholar or group; sectarian incitement; spreading fabricated hadith; ads, spam or irrelevant links; posting anyone’s personal details. Such comments may be removed without notice. Comments are the views of their authors.'] },
-      { h: '5. Questions', p: ['Sending a question requires sign-in and accurate details. We can’t promise to answer every question or by a set time. Questions and answers may be published, edited for clarity; your number and address are never published.'] },
-      { h: '6. Copyright and sharing', p: ['Original articles, translations and editing belong to Hujjatul Islam. You may share them for non-commercial da‘wah, unchanged and with a link to the source. Republishing whole articles elsewhere needs permission.'] },
-      { h: '7. Links, liability and changes', p: ['We are not responsible for other sites we link to. We try hard to be accurate but mistakes are possible; please tell us and we will correct them. We may change the site or these terms at any time. These terms are governed by the laws of Bangladesh.'] },
+      {
+        h: '1. Purpose of the site',
+        p: [
+          'The purpose of this site is to spread pure Islamic knowledge in the light of the Holy Quran and the Holy Sunnah. All articles are for education and general guidance.',
+          'No article replaces a personal fatwa. For specific personal matters such as divorce, inheritance, business contracts, medical cases or disputes, consult a qualified scholar directly.',
+        ],
+      },
+      {
+        h: '2. AI assistant',
+        p: ['The live-chat AI assistant is an automated program, not a mufti or a human. Its answers may contain mistakes, so do not take them as a fatwa. For important matters, send your question through the “Suwal-Jawab” (Q&A) page.'],
+      },
+      {
+        h: '3. Accounts',
+        p: [
+          'To create an account you must give your correct name and e-mail. You are responsible for keeping your password secret and for everything done from your account.',
+          'Creating an account with someone else’s name or identity is prohibited. If the rules are broken, the account may be suspended temporarily or permanently.',
+        ],
+      },
+      {
+        h: '4. Comments and code of conduct',
+        p: [
+          'Keep decency and good manners (adab) in comments. The following are prohibited: abusive or vulgar language; hatred or insults toward any person, scholar or group; sectarian incitement; spreading false or fabricated hadith; advertising, spam or irrelevant links; publishing your own or anyone else’s personal information (mobile number, address).',
+          'Comments that break these rules may be deleted without prior notice. Opinions expressed in comments are those of the commenter, not of the site.',
+        ],
+      },
+      {
+        h: '5. Sending questions',
+        p: [
+          'To send a question you must sign in and give correct information. There is no guarantee that every question will be answered, or answered within a set time.',
+          'Questions and answers may be published, with any necessary editing, for the benefit of all. Your mobile number and address are never published.',
+        ],
+      },
+      {
+        h: '6. Copyright and sharing',
+        p: [
+          'The original articles, translations and editing on this site belong to Hujjatul Islam. They may be shared for the purpose of da‘wah, non-commercially, without changing the text and with a link to the source.',
+          'Copying whole articles and publishing them on another website, in a book or for commercial use is not allowed without permission.',
+        ],
+      },
+      {
+        h: '7. Links to other sites',
+        p: ['Articles may contain links to other websites. We are not responsible for the content or privacy policies of those sites.'],
+      },
+      {
+        h: '8. Limitation of liability',
+        p: ['We do our utmost to keep the articles accurate, yet human error is possible. If you notice a mistake, please let us know; it will be checked and corrected, in sha Allah. The site’s management will not be liable for any loss arising from the use of the information on this site.'],
+      },
+      {
+        h: '9. Changes to the service',
+        p: ['We may change, suspend or close any part of the site at any time, and update these terms when needed. If you continue to use the site after an update, you will be considered to have accepted the new terms.'],
+      },
+      {
+        h: '10. Governing law',
+        p: ['These terms are governed by the laws in force in Bangladesh.'],
+      },
     ],
     updated: 'Last updated: 30 December 2026',
-    contact: 'For questions, see the contact page',
+    contact: 'If you have any questions, see the contact page',
   },
   ar: {
-    intro: 'باستخدامك موقع حجة الإسلام فإنك توافق على هذه الشروط.',
+    intro: 'باستخدامك موقع حجة الإسلام فإنك توافق على الالتزام بالشروط والسياسات الآتية. فإن لم ترغب في قبولها فنرجو ألا تستخدم الموقع.',
     sections: [
-      { h: '١. الغرض', p: ['ينشر الموقع العلم الشرعي في ضوء الكتاب والسنة للتعليم والإرشاد العام، ولا يغني عن الفتوى الشخصية من عالم مؤهل.'] },
-      { h: '٢. المساعد الذكي', p: ['المساعد برنامج آلي وليس مفتيًا، وقد يخطئ؛ فلا تعدّ أجوبته فتوى.'] },
-      { h: '٣. الحسابات والتعليقات', p: ['استخدم اسمك الحقيقي، والتزم بالأدب في التعليقات. يُمنع السب والطعن والتحريض الطائفي ونشر الأحاديث الموضوعة والإعلانات والبيانات الشخصية، وتُحذف المخالفات دون إشعار.'] },
-      { h: '٤. الحقوق والمشاركة', p: ['يجوز نشر المقالات لأغراض دعوية غير تجارية دون تعديل مع ذكر المصدر، ويحتاج النشر الكامل في مواقع أخرى إلى إذن.'] },
-      { h: '٥. التعديلات', p: ['قد نعدّل الموقع أو هذه الشروط في أي وقت.'] },
+      {
+        h: '١. غرض الموقع',
+        p: [
+          'غرض هذا الموقع نشر العلم الشرعي الصحيح في ضوء القرآن الكريم والسنة النبوية الشريفة. وجميع المقالات للتعليم والإرشاد العام.',
+          'لا تغني أي مقالة عن الفتوى الشخصية. ففي المسائل الشخصية المحددة كالطلاق والمواريث والعقود التجارية والحالات الطبية والنزاعات، استشر عالمًا مؤهلًا مباشرة.',
+        ],
+      },
+      {
+        h: '٢. المساعد الذكي',
+        p: ['المساعد الذكي في الدردشة المباشرة برنامج آلي، وليس مفتيًا ولا إنسانًا. وقد تقع في أجوبته أخطاء، فلا تعدّها فتوى. وفي المسائل المهمة أرسل سؤالك عبر صفحة «السؤال والجواب».'],
+      },
+      {
+        h: '٣. الحساب',
+        p: [
+          'يجب لإنشاء الحساب تقديم الاسم والبريد الإلكتروني الصحيحين. وأنت المسؤول عن حفظ كلمة المرور سرًّا، وعن كل ما يُفعل من حسابك.',
+          'يُمنع إنشاء حساب باسم غيرك أو بهويته. وعند مخالفة القواعد قد يُوقف الحساب مؤقتًا أو نهائيًا.',
+        ],
+      },
+      {
+        h: '٤. التعليقات وقواعد السلوك',
+        p: [
+          'التزم الحشمة والأدب في التعليقات. ويُمنع ما يلي: السب أو الكلام الفاحش؛ والبغض أو الطعن في أي شخص أو عالم أو جماعة؛ والتحريض الطائفي؛ ونشر الأحاديث المكذوبة أو الموضوعة؛ والإعلانات والرسائل المزعجة والروابط غير ذات الصلة؛ ونشر معلوماتك الشخصية أو معلومات غيرك (رقم الجوال أو العنوان).',
+          'قد تُحذف التعليقات المخالفة لهذه القواعد دون إشعار مسبق. والآراء الواردة في التعليقات تعبّر عن أصحابها لا عن الموقع.',
+        ],
+      },
+      {
+        h: '٥. إرسال الأسئلة',
+        p: [
+          'يلزم لإرسال سؤال تسجيل الدخول وتقديم معلومات صحيحة. ولا ضمان للإجابة عن كل سؤال، ولا للإجابة في وقت محدد.',
+          'قد تُنشر الأسئلة والأجوبة مع ما يلزم من تحرير لينتفع بها الجميع. ولا يُنشر رقم جوالك ولا عنوانك أبدًا.',
+        ],
+      },
+      {
+        h: '٦. حقوق النشر والمشاركة',
+        p: [
+          'حقوق المقالات الأصلية والترجمات والتحرير في هذا الموقع محفوظة لحجة الإسلام. ويجوز نشرها لأغراض الدعوة، بغير قصد تجاري، دون تغيير النص، ومع رابط المصدر.',
+          'لا يجوز نسخ المقالات كاملة ونشرها في موقع آخر أو كتاب أو لعمل تجاري دون إذن.',
+        ],
+      },
+      {
+        h: '٧. روابط المواقع الأخرى',
+        p: ['قد تحتوي المقالات على روابط لمواقع أخرى، ولسنا مسؤولين عن محتوى تلك المواقع ولا عن سياسات الخصوصية فيها.'],
+      },
+      {
+        h: '٨. حدود المسؤولية',
+        p: ['نبذل غاية جهدنا لتكون المقالات صحيحة، ومع ذلك قد يقع الخطأ البشري. فإن لاحظت خطأً فأخبرنا، وسيُراجع ويُصحَّح إن شاء الله. ولا تتحمّل إدارة الموقع مسؤولية أي ضرر ينشأ عن استخدام معلومات الموقع.'],
+      },
+      {
+        h: '٩. تغيير الخدمة',
+        p: ['يجوز لنا في أي وقت تغيير أي جزء من الموقع أو إيقافه أو إغلاقه، وتحديث هذه الشروط عند الحاجة. وإذا واصلت استخدام الموقع بعد التحديث عُدّ ذلك قبولًا منك للشروط الجديدة.'],
+      },
+      {
+        h: '١٠. القانون المعمول به',
+        p: ['تخضع هذه الشروط للقوانين المعمول بها في بنغلاديش.'],
+      },
     ],
     updated: 'آخر تحديث: ٣٠ ديسمبر ٢٠٢٦',
-    contact: 'للاستفسار راجع صفحة التواصل',
+    contact: 'إن كان لديك أي سؤال فراجع صفحة التواصل',
   },
 };
 
