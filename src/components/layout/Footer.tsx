@@ -148,7 +148,7 @@ export const Footer: React.FC = () => {
           <div className="flex items-center gap-4 text-white font-bold">
             {/* <span>Veritas & Sanctitas</span>
             <span>·</span> */}
-            <span>DEVELOPED BY: <a target='_blanck' href="https://rahatul-alom.vercel.app/">RAHAT</a></span>
+            <span>DEVELOPED BY: <a target='_blanck' href="https://www.rahatulalom.com/">RAHAT</a></span>
             <span>·</span>
             <span>Tri-lingual (BN · AR · EN)</span>
           </div>
