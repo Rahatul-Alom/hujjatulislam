@@ -145,7 +145,7 @@ export const Footer: React.FC = () => {
         {/* Bottom Bar */}
         <div className="pt-8 border-t border-stone-800 text-xs text-stone-400 flex flex-col sm:flex-row items-center justify-between gap-4">
           <p>{t.footer.copyright}</p>
-          <div className="flex items-center gap-4 text-stone-400 font-bold">
+          <div className="flex items-center gap-4 text-white font-bold">
             {/* <span>Veritas & Sanctitas</span>
             <span>·</span> */}
             <span>DEVELOPED BY: <a target='_blanck' href="https://rahatul-alom.vercel.app/">RAHAT</a></span>
